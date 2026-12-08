@@ -572,8 +572,6 @@ ${local(mode, 'h-stats', 'Stats')}
 
 ${pic(mode, `${OUTPUT_RAW}/profile-3d-contrib/profile-night-view.svg`, `${OUTPUT_RAW}/profile-3d-contrib/profile-season-animate.svg`, '3D contribution graph')}
 
-${pic(mode, `${OUTPUT_RAW}/github-snake-dark.svg`, `${OUTPUT_RAW}/github-snake.svg`, 'Contribution snake')}
-
 ${local(mode, 'h-skills', 'Skill set')}
 
 <table>

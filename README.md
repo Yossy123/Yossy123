@@ -64,12 +64,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yossy123/Yossy123/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yossy123/Yossy123/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/Yossy123/Yossy123/output/github-snake.svg" width="100%" alt="Contribution snake"/>
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-skills-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/h-skills-light.svg"/>
   <img src="assets/h-skills-light.svg" width="100%" alt="Skill set"/>

@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate 3D contribution graph
 
 on:
   schedule:
@@ -23,14 +23,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
-      - name: Generate the snake SVG files
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
 
       - name: Collect 3D graph into dist
         run: |
