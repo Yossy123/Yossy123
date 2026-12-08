@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="AI">
+<title>AI</title>
+<style>.s{transform-box:fill-box;transform-origin:center;animation:s 2.4s ease-in-out infinite}@keyframes s{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.6);opacity:.5}}</style>
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M112 64C122.8 125.2 122.8 125.2 184 136C122.8 146.8 122.8 146.8 112 208C101.2 146.8 101.2 146.8 40 136C101.2 125.2 101.2 125.2 112 64Z" fill="#74AA9C"/>
+<path d="M184 40C188.5 65.5 188.5 65.5 214 70C188.5 74.5 188.5 74.5 184 100C179.5 74.5 179.5 74.5 154 70C179.5 65.5 179.5 65.5 184 40Z" fill="#A7F3D0" class="s"/>
+</svg>

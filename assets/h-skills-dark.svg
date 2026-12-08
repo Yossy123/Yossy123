@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="Skill Set">
+<title>Skill Set</title>
+<style>.sweep{animation:sweep 3.6s cubic-bezier(.6,0,.4,1) infinite}@keyframes sweep{from{transform:translateX(-180px)}to{transform:translateX(759px)}} .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(405deg)}} .d{animation:d 1.5s ease-in-out infinite}@keyframes d{0%,100%{opacity:.2}50%{opacity:1}}</style>
+<defs>
+<clipPath id="line"><rect x="225" y="51" width="719" height="6"/></clipPath>
+<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#FF6EC7" stop-opacity="0"/><stop offset=".6" stop-color="#FF6EC7"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#FF6EC7" stop-opacity=".7"/><stop offset=".35" stop-color="#263056"/><stop offset="1" stop-color="#263056"/></linearGradient>
+</defs>
+<rect x="14" y="46" width="16" height="16" fill="none" stroke="#FF6EC7" stroke-width="2" transform="rotate(45 22 54)"/>
+<rect x="18" y="50" width="8" height="8" fill="#38BDF8" class="spin"/>
+<text x="44" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="2" fill="#FF6EC7" font-weight="600">03 ・ 技術スタック</text>
+<text x="44" y="63" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="27" font-weight="800" fill="#F1F5F9">Skill Set</text>
+<rect x="225" y="53.25" width="719" height="1.5" fill="url(#base)"/>
+<g clip-path="url(#line)"><rect x="225" y="52" width="180" height="4" rx="2" fill="url(#sg)" class="sweep"/></g>
+<circle cx="958" cy="54" r="3.2" fill="#FF6EC7" class="d" style="animation-delay:0s"/><circle cx="972" cy="54" r="3.2" fill="#38BDF8" class="d" style="animation-delay:0.25s"/><circle cx="986" cy="54" r="3.2" fill="#FF6EC7" class="d" style="animation-delay:0.5s"/>
+</svg>

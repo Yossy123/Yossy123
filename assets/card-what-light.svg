@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="What I Do">
+<title>What I Do</title>
+<style>.edge{animation:edge 10s linear infinite}@keyframes edge{to{stroke-dashoffset:-1000}} .ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}@keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}} .rise{animation:rise 7s ease-in-out infinite}@keyframes rise{0%{transform:translate(0,14px) rotate(0);opacity:0}30%{opacity:1}100%{transform:translate(-18px,-34px) rotate(200deg);opacity:0}} .flow{animation:flow 3.5s linear infinite}@keyframes flow{from{transform:translateY(-60px)}to{transform:translateY(240px)}} .glow{animation:glow 6s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.35}50%{opacity:.8}}</style>
+<defs>
+<clipPath id="shape"><rect x="1" y="1" width="998" height="238" rx="18"/></clipPath>
+<clipPath id="col"><rect x="189" y="22" width="2" height="196"/></clipPath>
+<linearGradient id="num" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0284C7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+<linearGradient id="edgeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0284C7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0284C7" stop-opacity="0"/><stop offset=".5" stop-color="#0284C7"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#0284C7" stop-opacity="0.14"/><stop offset="1" stop-color="#0284C7" stop-opacity="0"/></radialGradient>
+<path id="petal" d="M0,-7 L1.6,-5.2 C4.5,-7.5 7.5,-3 5.2,2.2 C3.6,6 1.2,8.2 0,9 C-1.2,8.2 -3.6,6 -5.2,2.2 C-7.5,-3 -4.5,-7.5 -1.6,-5.2 Z"/>
+</defs>
+<rect x=".75" y=".75" width="998.5" height="238.5" rx="18" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1.5"/>
+<g clip-path="url(#shape)">
+<rect width="190" height="240" fill="#0284C7" opacity="0.06"/>
+<circle cx="960" cy="10" r="240" fill="url(#halo)" class="glow"/>
+<g transform="translate(811 200.9)"><g class="rise" style="animation-duration:9.6s;animation-delay:-3.3s"><use href="#petal" transform="scale(0.9)" fill="#EC4899" opacity=".5"/></g></g><g transform="translate(849.9 157.6)"><g class="rise" style="animation-duration:7.4s;animation-delay:-0.2s"><use href="#petal" transform="scale(0.6)" fill="#0284C7" opacity=".5"/></g></g><g transform="translate(782.5 69.4)"><g class="rise" style="animation-duration:8.4s;animation-delay:-2.9s"><use href="#petal" transform="scale(0.7)" fill="#EC4899" opacity=".5"/></g></g><g transform="translate(794.6 192.5)"><g class="rise" style="animation-duration:7.8s;animation-delay:-1.9s"><use href="#petal" transform="scale(0.8)" fill="#0284C7" opacity=".5"/></g></g><g transform="translate(796.9 135.2)"><g class="rise" style="animation-duration:8s;animation-delay:-6.9s"><use href="#petal" transform="scale(0.9)" fill="#EC4899" opacity=".5"/></g></g><g transform="translate(818.2 170.8)"><g class="rise" style="animation-duration:8.5s;animation-delay:-1.2s"><use href="#petal" transform="scale(0.7)" fill="#0284C7" opacity=".5"/></g></g><g transform="translate(763.6 30.3)"><g class="rise" style="animation-duration:9.4s;animation-delay:-5s"><use href="#petal" transform="scale(0.9)" fill="#EC4899" opacity=".5"/></g></g>
+</g>
+<rect x="189.5" y="22" width="1" height="196" fill="#FBCFE8"/>
+<g clip-path="url(#col)"><rect x="189" y="0" width="2" height="60" fill="url(#beam)" class="flow"/></g>
+<text x="40" y="114" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="56" font-weight="800" fill="url(#num)" letter-spacing="-2">02</text>
+<text x="42" y="146" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#334155">専門分野</text>
+<text x="42" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1.5" fill="#0284C7">// WHAT I DO</text>
+<circle cx="228" cy="57" r="5" fill="#0284C7" class="ping"/><circle cx="228" cy="57" r="5" fill="#0284C7"/>
+<text x="246" y="65" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="25" font-weight="700" fill="#0F172A">What I Do</text>
+<text x="964" y="62" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#64748B">02 // 専門分野  [ 02 / 04 ]</text>
+<text x="228" y="108" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#334155">I build fullstack web apps with Laravel and React, and wire up</text>
+<text x="228" y="138" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#334155">business workflows with n8n and AI. I enjoy turning repetitive</text>
+<text x="228" y="168" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#334155">manual tasks into systems that run on their own, and understanding</text>
+<text x="228" y="198" font-family="'Segoe UI', Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#334155">how things work under the hood.</text>
+<rect x=".75" y=".75" width="998.5" height="238.5" rx="18" fill="none" stroke="url(#edgeG)" stroke-width="2" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round" class="edge" style="animation-delay:-2.5s"/>
+</svg>
